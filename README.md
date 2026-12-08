@@ -14,6 +14,8 @@ The work is organized into three milestones. Each has a pinned tracking issue wi
 
 **Follow the [guided learning path](docs/learning-path.md)** for ordered sessions, exercises, completion gates, and the next action at each stage. The longer resource list below is a reference, not a requirement to finish every tutorial.
 
+**Research project:** [looped-compute-budget](https://github.com/sidagarwal-labs/looped-compute-budget) — at fixed parameters and training compute, is it better to loop a small Transformer or take more optimizer steps, and does the answer depend on carry-chain length in addition?
+
 | Milestone | Goal | Roadmap steps | Tracking |
 | --- | --- | --- | --- |
 | 1. Foundations (**current**) | Learn PyTorch and train a tiny GPT from scratch. | 0–2 | [#1](https://github.com/sidagarwal-labs/LLMs/issues/1) · [milestone](https://github.com/sidagarwal-labs/LLMs/milestone/1) |

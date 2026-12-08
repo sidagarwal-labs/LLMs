@@ -8,6 +8,10 @@ and complete its tensor exercises on CPU. Follow
 [the Colab setup and saving instructions](../README.md#colab-first-setup).
 Do not install an RL stack or rent a GPU yet.
 
+**Side project:** looped versus dense Transformers on addition lives in
+[looped-compute-budget](https://github.com/sidagarwal-labs/looped-compute-budget).
+It does not replace the completion gates below.
+
 | Stage | Question | Deliverable | Tracking |
 | --- | --- | --- | --- |
 | [1. Foundations](#stage-1-foundations) | How do model weights actually learn? | Your tiny GPT, loss curves, and explanations. | [Issue #1](https://github.com/sidagarwal-labs/LLMs/issues/1) |
